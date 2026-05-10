@@ -1,4 +1,4 @@
-﻿*.log
+*.log
 tmp*.js
 check*.js
 fix*.js
@@ -14,7 +14,18 @@ ahjxjy_login*.js
 build_*.js
 temp_*.js
 ref-script.js
+task-artifact_*.md
+task-summary_*.md
 !ahjxjy-helper.user.js
-*.md
-!README.md
 memory/
+node_modules/
+.openclaw/
+*.py
+*.html
+*.png
+*.json
+!package.json
+*.txt
+ahjxjy/
+ahjxjy-autoplayer/
+sessions/

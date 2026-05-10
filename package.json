@@ -1,0 +1,16 @@
+{
+  "name": "ahjxjy-helper",
+  "version": "1.1.0",
+  "description": "安徽继续教育在线 (ahjxjy.cn) 自动刷课 Tampermonkey 脚本",
+  "main": "ahjxjy-helper.user.js",
+  "scripts": {
+    "check": "node --check ahjxjy-helper.user.js"
+  },
+  "keywords": ["tampermonkey", "userscript", "ahjxjy", "autoplay"],
+  "author": "OpenClaw",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/struggle322440/ahjxjy-helper.git"
+  }
+}
